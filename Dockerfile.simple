@@ -1,0 +1,6 @@
+# Vulnerable app for testing
+FROM python:3.9-slim-bullseye
+RUN pip install flask==2.2.5
+COPY app.py /app/app.py
+WORKDIR /app
+CMD ["python", "app.py"]

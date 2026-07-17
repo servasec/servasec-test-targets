@@ -1,0 +1,11 @@
+{
+  "name": "test-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "4.17.19",
+    "minimist": "0.0.8",
+    "axios": "0.21.1",
+    "express": "4.17.1",
+    "node-fetch": "2.6.1"
+  }
+}
